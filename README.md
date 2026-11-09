@@ -2,7 +2,7 @@
 
 Ứng dụng quản lý sinh viên — DevOps Lab 5.
 
-**Version 1.0.0** — Bài thực hành của Nịnh Thanh Khương.
+**Version 1.0.0** — Developed by Team B.
 
 **Sinh viên:** Nịnh Thanh Khương · **MSSV:** DTC235180104 · **Lớp:** KTPM K22B
 
