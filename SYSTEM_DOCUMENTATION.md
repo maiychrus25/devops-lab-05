@@ -27,7 +27,7 @@ Các function phải được định nghĩa trước khối if __name__ == '__m
 
 ## Thêm sinh viên — add_student
 
-Trạng thái: chưa triển khai.
+Trạng thái: đã triển khai và kiểm thử trên feature/add-student.
 Hợp đồng theo đề: thêm một Student khi mã chưa tồn tại; mã trùng giữ nguyên danh sách và trả lại chính danh sách đó.
 Duy trì thứ tự và dữ liệu các sinh viên đã có; không thêm persistence hoặc tương tác ngoài phạm vi bài.
 
