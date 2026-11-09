@@ -3,7 +3,7 @@
 docs-check: lab5-student-manager
 
 Phiên bản: 1.0.0.
-Trạng thái: đang thực hành; chưa hoàn tất workflow GitHub và review.
+Trạng thái: mã nguồn đã triển khai và kiểm thử; còn thiếu review/approve độc lập giữa hai người theo tiêu chí cộng tác của đề.
 
 ## Phạm vi
 
@@ -41,5 +41,9 @@ Từ khóa rỗng giữ ngữ nghĩa substring của mẫu: khớp mọi sinh vi
 
 make build kiểm tra cú pháp Python và kết thúc bằng Build succeeded; make test dùng unittest; make lint dùng tabnanny và node scripts/check-docs.js.
 Khi tích hợp, src/main.py có conflict thật vì hai nhánh thêm function cùng vị trí. Bản giải quyết giữ cả hai function và cả hai lời gọi demo; test CLI kiểm tra bốn mã, tổng bốn sinh viên và hai kết quả "Van".
-Hai vòng stress, PR, merge conflict và trạng thái nhánh sẽ được bổ sung từ thao tác thật.
+PR #1 thêm sinh viên, #2 tìm kiếm, #3/#4 thực hành conflict README. Hai nhánh README từ cùng commit 7e9a285 sửa cùng dòng; merge B trước rồi tích hợp develop vào A tạo conflict thật. Bản giải quyết giữ Team A & Team B và tạo merge commit hai parent. Nhãn A/B không đại diện cho hai tác giả thật.
+Bản ổn định được phát hành bằng merge develop vào main sau kiểm chứng; chỉ xóa feature branch đã merge và giữ lịch sử/PR, không force-push.
+12 bài unittest kiểm tra các hành vi hiện có: trường dữ liệu/chuỗi model; thêm vào danh sách rỗng, thêm mã mới, bảo toàn dữ liệu khi trùng; tìm theo tên/mã không phân biệt hoa thường, từ khóa rỗng, không khớp, danh sách rỗng, thứ tự và dữ liệu nguồn; CLI giữ đủ bốn mã, tổng bốn sinh viên và hai kết quả Van.
+Hai vòng stress trên bản tích hợp: 1.000/5.000 bản ghi, 100/500 lần thử mã trùng, bảy tình huống tìm và mười lần chạy CLI mỗi vòng, đều đạt. Stress kiểm tra cả dữ liệu, object identity, thứ tự và serialization. Đây là console demo nên không có kiểm tra desktop/mobile.
+Ghi chú sau phát hành: mã được nộp dưới dạng source, không ZIP; review kỹ thuật AI được ghi là COMMENTED, không phải APPROVED của người thứ hai. Giới hạn dữ liệu trong bộ nhớ và yêu cầu cộng tác độc lập được công bố trong README.
 Mã nguồn được bàn giao qua GitHub; docs/, AGENTS.md, logs/, screenshots/ và ZIP không được đưa lên Git.

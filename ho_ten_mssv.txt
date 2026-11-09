@@ -3,4 +3,4 @@ MSSV: DTC235180104
 Lớp: KTPM K22B
 Bài nộp: Lab 5 — Quản lý mã nguồn với Git Flow và Code Review trên GitHub
 Ngày thực hành: 09/11/2026
-Hình thức cộng tác: chờ xác nhận; không giả danh thành viên khác
+Hình thức thực hành: hai clone cục bộ cùng danh tính maiychrus25; chưa có review/approve độc lập của thành viên thứ hai
