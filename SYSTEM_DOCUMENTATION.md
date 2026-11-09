@@ -33,7 +33,7 @@ Duy trì thứ tự và dữ liệu các sinh viên đã có; không thêm persi
 
 ## Tìm kiếm — search_student
 
-Trạng thái: chưa triển khai.
+Trạng thái: đã triển khai và kiểm thử trên feature/search-student.
 Hợp đồng theo đề: tìm substring trên tên hoặc mã, không phân biệt hoa thường; trả danh sách khớp và không thay đổi dữ liệu nguồn.
 Từ khóa rỗng giữ ngữ nghĩa substring của mẫu: khớp mọi sinh viên; không khớp thì trả danh sách rỗng.
 
