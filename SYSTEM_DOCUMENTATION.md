@@ -21,7 +21,7 @@ to_dict trả đủ bốn trường tiếng Anh; không thay đổi tên public 
 
 ## Console entry point
 
-Trạng thái: chưa triển khai.
+Trạng thái: đã triển khai và kiểm thử; hiển thị ba sinh viên gốc.
 `src/main.py` sẽ hiển thị danh sách sinh viên mẫu theo đề.
 Các function phải được định nghĩa trước khối if __name__ == '__main__' để tránh lỗi gọi trước định nghĩa.
 
